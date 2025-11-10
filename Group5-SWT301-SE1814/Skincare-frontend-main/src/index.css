@@ -1,0 +1,62 @@
+/* Tailwind setting */
+@import "tailwindcss";
+
+/* PrimeReact setting */
+@layer tailwind-base, primereact, tailwind-utilities;
+
+/* IMPORTANT: In "styled" mode you must add the PrimeReact Theme here. Do NOT include in "unstyled" mode */
+@import "primereact/resources/themes/lara-light-blue/theme.css"
+	layer(primereact);
+
+@layer tailwind-base {
+	/* @tailwind base; */
+}
+
+@layer tailwind-utilities {
+	/* @tailwind components; */
+	/* @tailwind utilities; */
+}
+
+/* GLOBAL COLOR */
+:root {
+	--clr-orange: #ff6600;
+	--clr-green: #326e51;
+	--clr-text: #333;
+}
+/* Background Colors */
+.bg-global {
+	background-color: #326e51;
+}
+
+.bg-global-dark {
+	background-color: #333;
+}
+
+.bg-orange {
+	background-color: #ff6600;
+}
+
+/* Text Colors */
+.clr-global {
+	color: #326e51;
+}
+
+.clr-orange {
+	color: #ff6600;
+}
+/* Hover Effects for Buttons or Links */
+.hover\:bg-global:hover {
+	background-color: #326e51;
+}
+
+.hover\:bg-orange:hover {
+	background-color: #ff6600;
+}
+
+.hover\:clr-global:hover {
+	color: #326e51;
+}
+
+.hover\:clr-orange:hover {
+	color: #ff6600;
+}
